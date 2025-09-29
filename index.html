@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docs Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📝 Docs Clone</h1>
+    <div id="toolbar">
+      <button onclick="format('bold')"><b>B</b></button>
+      <button onclick="format('italic')"><i>I</i></button>
+      <button onclick="format('underline')"><u>U</u></button>
+      <button onclick="format('insertUnorderedList')">• Lista</button>
+      <button onclick="format('insertOrderedList')">1. Lista</button>
+      <button onclick="format('formatBlock','h1')">H1</button>
+      <button onclick="format('formatBlock','h2')">H2</button>
+      <button onclick="saveDoc()">💾 Spara</button>
+      <button onclick="clearDoc()">🗑 Rensa</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="editor" contenteditable="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
